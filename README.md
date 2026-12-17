@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Ge Shi. I am a PhD student at Beijing Institute of Technology and hold a Master’s degree in Statistics from Beijing Jiaotong University. I previously worked on the foundation model teams at ByteDance, Hillhouse, and Huawei. Now, I'm on the Kimi coding team at Moonshot AI, focusing on coding agent evaluations.
+I'm Ge Shi. I am a PhD student at Beijing Institute of Technology and hold a Master’s degree in Statistics from Beijing Jiaotong University. I previously worked on the foundation model teams at ByteDance, Hillhouse, and Huawei, focusing on coding agent evaluations.
 
 - 🔭 I’m currently working on horizon-related efficient RL training and long-horizon post-evaluation, all for coding tasks:).
 - 🌱 I’m currently learning full-stage long-context and horizon training.
