@@ -1,11 +1,16 @@
 ## Hi, I’m Ge Shi 👋
 
-I’m a PhD student at **Beijing Institute of Technology** and an intern at **Moonshot AI**, where I work with the Kimi Coding Team and Product Team.
-
-Previously, I evaluated coding agents on the foundation model teams at ByteDance, Hillhouse, and Huawei. I hold a master’s degree in statistics from Beijing Jiaotong University.
+I’m a PhD student at **Beijing Institute of Technology** and hold a master’s degree in statistics from Beijing Jiaotong University.
 
 - 🔭 I study how to train coding agents efficiently with reinforcement learning and how to evaluate them on long-horizon tasks.
 - 🌱 I’m exploring how models learn to use long contexts at different stages of training.
+
+### Selected internships
+
+I’ve had **six internships** in total, including the roles below.
+
+- **Moonshot AI** · I currently work with the Kimi Coding Team and Product Team.
+- **ByteDance, Hillhouse, and Huawei** · I evaluated coding agents on their foundation model teams.
 
 ### Selected open source contributions
 
