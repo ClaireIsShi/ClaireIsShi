@@ -1,25 +1,20 @@
-## Hi there 👋
+## Hi, I’m Ge Shi 👋
 
-I'm Ge Shi. I am a PhD student at Beijing Institute of Technology and hold a Master’s degree in Statistics from Beijing Jiaotong University. I previously worked on the foundation model teams at ByteDance, Hillhouse, and Huawei, focusing on coding agent evaluations. Now I'm an intern at Moonshot AI, working on the Kimi Coding Team and Product Team.
+I’m a PhD student at **Beijing Institute of Technology** and an intern at **Moonshot AI**, where I work with the Kimi Coding Team and Product Team.
 
-- 🔭 I’m currently working on horizon-related efficient RL training and long-horizon post-evaluation, all for coding tasks:).
-- 🌱 I’m currently learning full-stage long-context and horizon training.
-- 🤔 I’m looking forward to fresh innovative ideas! :D
+Previously, I evaluated coding agents on the foundation model teams at ByteDance, Hillhouse, and Huawei. I hold a master’s degree in statistics from Beijing Jiaotong University.
 
-My E-mail:
+- 🔭 I study how to train coding agents efficiently with reinforcement learning and how to evaluate them on long-horizon tasks.
+- 🌱 I’m exploring how models learn to use long contexts at different stages of training.
 
-geshi0405geshi@gmail.com
-Wechat:
+### Selected open source contributions
 
-ICBCNT
+- **[Alma #394](https://github.com/yetone/alma/pull/394)** · Added the option to choose an ACP provider and model for each Legion unit in the desktop app and CLI. [View the commit on `main`](https://github.com/yetone/alma/commit/7ff2c6d76d403a655a836ee8669d6ea14eb2e660).
+- **[UCCL #1266](https://github.com/uccl-project/uccl/pull/1266)** · Added shape checks for top-k indices and routing weights to prevent kernels from silently reading the wrong weights.
+- **[UCCL #1267](https://github.com/uccl-project/uccl/pull/1267)** · Fixed a memory registration leak in the P2P benchmark. In a [CPU simulation with four message sizes](https://github.com/uccl-project/uccl/pull/1267#pullrequestreview-6511867520), the number of registrations left per rank dropped **from 16 to 0**.
 
-You can reach me in any way.
+### Get in touch
 
-Here are some ideas to get you started:
+I’m always happy to hear new research ideas! I’m also an INTP and a fan of Olivia Rodrigo and NewJeans. :D
 
-- 🔭 I’m currently working on horizon-realted efficiency RL training, long-horizon post-eval.
-- 🌱 I’m currently learning full stage long-context & horizon training.
-- 🤔 I’m looking for help with your new idea!! :D
-- 💬 Ask me about Olivia Rodrigo and NewJeans (I love them!)
-- ⚡ Fun fact: I'm actualy an INTP.
--->
+[geshi0405geshi@gmail.com](mailto:geshi0405geshi@gmail.com) · WeChat `ICBCNT`
