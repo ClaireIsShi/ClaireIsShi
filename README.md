@@ -10,7 +10,7 @@ I’m a PhD student at **Beijing Institute of Technology** and hold a master’s
 I’ve had **six internships** in total, including the roles below.
 
 - **Moonshot AI** · I currently work with the Kimi Coding Team and Product Team.
-- **ByteDance, Hillhouse, and Huawei** · I evaluated coding agents on their foundation model teams.
+- **ByteDance, Hillhouse, and Huawei** · I worked with their foundation model teams on coding agents.
 
 ### Selected open source contributions
 
