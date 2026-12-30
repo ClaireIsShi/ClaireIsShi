@@ -12,6 +12,12 @@ I’ve had **six internships** in total, including the roles below.
 - **Moonshot AI** · I currently work with the Kimi Coding Team.
 - **ByteDance, Hillhouse, and Huawei** · I worked with their foundation model teams on coding agents.
 
+### Open source contributions
+
+- **[UCCL](https://github.com/uccl-project/uccl)** · I fixed a [synchronization bug](https://github.com/uccl-project/uccl/pull/1272) in the expert parallelism backend that could let the GPU resume while RDMA writes were still in flight.
+- **[Ollama](https://github.com/ollama/ollama)** · I corrected [token accounting](https://github.com/ollama/ollama/pull/21081) so failed inference requests no longer inflate Prometheus token counters.
+- **[Alma](https://github.com/yetone/alma)** · I added [support for custom ACP providers](https://github.com/yetone/alma/commit/7ff2c6d76d403a655a836ee8669d6ea14eb2e660) such as Kimi CLI to Legion’s agent picker and CLI.
+
 ### Get in touch
 
 I’m always happy to hear new research ideas! I’m also an INTP and a fan of Olivia Rodrigo and NewJeans. :D
